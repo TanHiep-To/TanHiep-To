@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <i>"The act of taking the first step is what separates the winners from the losers." — <b>Brian Tracy</b></i>
+    <i>"Inner peace is when you realize that, in the end, nothing matters." — <b>Maxime Lagace</b></i>
   </p>
 
   <p>
