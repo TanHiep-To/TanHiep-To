@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <i>"Your very silence shows you agree." — <b>Euripides</b></i>
+    <i>"Nothing ever goes away until it has taught us what we need to know." — <b>Pema Chodron</b></i>
   </p>
 
   <p>
