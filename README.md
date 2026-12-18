@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <i>"Do the difficult things while they are easy and do the great things while they are small." — <b>Lao Tzu</b></i>
+    <i>"You don't earn loyalty in a day. You earn loyalty day-by-day." — <b>Jeffrey Gitomer</b></i>
   </p>
 
   <p>
