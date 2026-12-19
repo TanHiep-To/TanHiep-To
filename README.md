@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <i>"Be not glad at the misfortune of another, though he may be your enemy." — <b>George Washington</b></i>
+    <i>"The biggest adventure is what lies ahead." — <b>J.R.R. Tolkien</b></i>
   </p>
 
   <p>
