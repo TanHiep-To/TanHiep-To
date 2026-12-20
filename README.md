@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <i>"The price of inaction is far greater than the cost of making a mistake." — <b>Meister Eckhart</b></i>
+    <i>"Because of your smile, you make life more beautiful." — <b>Thich Nhat Hanh</b></i>
   </p>
 
   <p>
