@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <i>"Progress is limited by your ability to change your mind." — <b>Jack Butcher</b></i>
+    <i>"Life is a gift. Never forget to enjoy and bask in every moment you are in." — <b>Celestine Chua</b></i>
   </p>
 
   <p>
