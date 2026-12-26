@@ -8,7 +8,7 @@
   </a>
 
   <p>
-    <i>"Our greatest fears lie in anticipation." — <b>Honore de Balzac</b></i>
+    <i>"In spite of everything, I shall rise again." — <b>Vincent van Gogh</b></i>
   </p>
 
   <p>
